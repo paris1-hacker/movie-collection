@@ -224,10 +224,10 @@ Expected response:
 Backend Engineer | Node.js | Express.js / Django | Python 
 
 
-## 👤 Group Member
-**Ayade Divine Ayade**
-Software Engineer | Node.js | Express.js
-24/CSC/050
+## 👤 Group Member                                    ## 👤 Group Member                    
+**Ayade Divine Ayade**                                **Oto Obong Joseph Tom**
+Software Engineer | Node.js | Express.js              Software Engineer | Node.js | Express.js
+24/CSC/050                                            24/CSC/275
 
 ## 👤 Group Member
 **Abi Douyila**
@@ -250,9 +250,6 @@ Software Engineer | Node.js | Express.js
 24/CSC/100
 
 
-## 👤 Group Member
-**Oto-Obong Joseph Tom**
-Software Engineer | Node.js | Express.js
-24/CSC/275
+
 
 
