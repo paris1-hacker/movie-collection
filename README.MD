@@ -216,21 +216,7 @@ Expected response:
 ### Screenshot
 ![GET Endpoint](docs/get.png)
 
-# 📋 Example Workflow
 
-1. Start the server.
-
-```bash
-npm run dev
-```
-
-2. Send a **POST** request to add a movie.
-
-3. Send a **GET** request to retrieve all movies.
-
-4. Verify that the newly added movie appears in the response.
-
----
 
  [THIS PROJECT IS DONE AND IMPLEMENTED BY ] 
 ## 👤 Group Leader
